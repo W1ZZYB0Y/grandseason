@@ -1,0 +1,91 @@
+:root {
+  --brand: #002b5c;
+  --accent: #0d6efd;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fff;
+  color: #333;
+  margin: 0;
+}
+
+.navbar-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+/* ✅ Fixed Hero Banner */
+.hero-banner {
+  position: relative;
+  background: url('../images/images\ \(3\).jpg') no-repeat center center/cover; 
+  min-height: 100vh; /* Full screen height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-banner .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55); /* Dark overlay for readability */
+  z-index: 1;
+}
+
+.hero-banner .container {
+  position: relative;
+  z-index: 2; /* Keep text above overlay */
+}
+
+.subtitle {
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #fff;
+  opacity: .9;
+}
+
+.reservation-form .form-control,
+.reservation-form .form-select {
+  border-radius: 0;
+}
+
+.card {
+  border: 0;
+  border-radius: 8px;
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+footer {
+  background: #0b1220;
+  color: #cfd8e3;
+}
+
+.btn-primary {
+  background: var(--brand);
+  border-color: var(--brand);
+}
+
+.btn-primary:hover {
+  background: #000000;
+}
+
+@media (max-width: 768px) {
+  .hero-banner {
+    min-height: 60vh; /* Mobile-friendly hero */
+  }
+  .card img {
+    height: 180px;
+  }
+}
